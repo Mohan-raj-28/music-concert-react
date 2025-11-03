@@ -1,8 +1,9 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
-import Events from "./pages/Events";
-import NotFound from "./pages/NotFound";
+import Home from "./Pages/Home";
+import Events from "./Pages/Events";
+import NotFound from "./Pages/NotFound";
+
 
 const App = () => (
   <Routes>
